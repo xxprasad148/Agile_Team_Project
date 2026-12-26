@@ -21,6 +21,6 @@ GitHub
 
 ## Branching Strategy
 
--main: stable code
+- main: stable code
 
--feature branches: individual features
+- feature branches: individual features
