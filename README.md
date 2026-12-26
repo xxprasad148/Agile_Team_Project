@@ -5,17 +5,17 @@ This Project is developed as part of an Agile Practical Assignment to understand
 
 ## Team Members
 
--Student A
+- Student A
 
--Student B
+- Student B
 
--Student C
+- Student C
 
 ## Tools Used
 
 GitHub
 
--Agile Board
+- Agile Board
 
 - Markdown
 
