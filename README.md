@@ -1,9 +1,9 @@
 # Agile_Team_Mini_Project
 
-##Project Description 
+## Project Description 
 This Project is developed as part of an Agile Practical Assignment to understand team collaboration and version control
 
-##Team Members
+## Team Members
 
 -Student A
 
@@ -11,7 +11,7 @@ This Project is developed as part of an Agile Practical Assignment to understand
 
 -Student C
 
-##Tools Used
+## Tools Used
 
 GitHub
 
@@ -19,7 +19,7 @@ GitHub
 
 - Markdown
 
-##Branching Strategy
+## Branching Strategy
 
 -main: stable code
 
